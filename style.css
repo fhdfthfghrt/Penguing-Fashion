@@ -1,0 +1,10 @@
+*{
+    font-family:"Roboto", sans-serif ;
+}
+h1, h2, h3, span{
+    font-family: "Bebas Neue", sans-serif;
+}
+button{
+    background-image: linear-gradient(#A4BC46, #85A019)
+}
+
